@@ -1,0 +1,29 @@
+@media only screen and (max-width: 400px) {
+  .title-text-02  {
+    display: inline-block;
+    text-align: center;
+    font-weight: 500;
+    font-size: 1.7rem;
+    margin-bottom: 40px;
+  }
+  .title-text-02 span {
+    font-weight: 700;
+  }
+  .title-text {
+    display: none;
+  }
+  #title {
+  margin-right: 0px;
+}
+  body {
+    justify-content: center;
+    margin-left: 0px;
+    flex-direction: column;
+  }
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:active {
+    background-color: rgb(29, 29, 29);
+  }
+}
